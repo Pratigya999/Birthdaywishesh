@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HAPPY BIRTHDAY SIR JI❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+/* LOVE GAMES */
+
+.game-card {
+  position: relative;
+  width: min(92%, 580px);
+  min-height: 300px;
+  margin: 25px auto;
+  padding: 30px 20px;
+  background: #ffffff14;
+  border: 1px solid #ffffff40;
+  border-radius: 25px;
+  backdrop-filter: blur(12px);
+  overflow: hidden;
+}
+
+.game-actions {
+  position: relative;
+  height: 110px;
+  margin-top: 15px;
+}
+
+.game-actions button {
+  min-width: 100px;
+}
+
+#noButton {
+  position: absolute;
+  left: 58%;
+  top: 8px;
+  z-index: 5;
+  touch-action: manipulation;
+}
+
+#yesButton {
+  position: absolute;
+  left: 12%;
+  top: 8px;
+}
+
+.game-message {
+  display: none;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 15px;
+  background: #ffffff15;
+  animation: appear 0.7s ease;
+}
+
+.date-form {
+  display: none;
+  margin-top: 20px;
+  text-align: left;
+  animation: appear 0.7s ease;
+}
+
+.date-form label {
+  display: block;
+  margin-top: 14px;
+  color: #ffd3e5;
+  font-size: 13px;
+}
+
+.date-form input,
+.date-form textarea {
+  width: 100%;
+  margin-top: 7px;
+  padding: 13px;
+  border-radius: 12px;
+  border: 1px solid #ffffff50;
+  background: #ffffffed;
+  color: #382039;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.date-form textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+.date-form button {
+  display: block;
+  margin: 20px auto 0;
+}
+
+.date-result {
+  display: none;
+  padding: 20px;
+  margin-top: 20px;
+  border: 1px solid #ffc9df;
+  border-radius: 18px;
+  background: #ffffff15;
+}
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(145deg,#101b35,#283c5a,#573c58);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+section {
+  min-height: 100vh;
+  padding: 75px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+h1,h2,h3 {
+  font-family: 'Great Vibes', cursive;
+  font-weight: normal;
+  color: #ffc9df;
+}
+
+h1 {
+  font-size: clamp(3.5rem,10vw,6rem);
+}
+
+h2 {
+  font-size: clamp(2.8rem,8vw,4.2rem);
+}
+
+p {
+  max-width: 650px;
+  line-height: 1.9;
+  margin: 17px auto;
+  color: #f8eaf1;
+  font-size: 15px;
+}
+
+button {
+  background: linear-gradient(120deg,#ffd0e2,#dc91b5);
+  color: #382039;
+  border: none;
+  border-radius: 40px;
+  padding: 14px 26px;
+  margin: 12px;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: 0 5px 25px #ffafd355;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.07);
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.star {
+  position: absolute;
+  color: #fff2cf;
+  animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  from {opacity:.2;transform:scale(.7);}
+  to {opacity:1;transform:scale(1.3);}
+}
+
+.heart {
+  position: fixed;
+  bottom: -40px;
+  z-index: 20;
+  pointer-events: none;
+  animation: floatUp 7s linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.glow {
+  text-shadow: 0 0 20px #ff9bc9,0 0 45px #ff9bc9;
+}
+
+.glass {
+  width: min(92%,580px);
+  padding: 30px 22px;
+  margin: 25px auto;
+  background: #ffffff13;
+  border: 1px solid #ffffff40;
+  border-radius: 25px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 40px #0003;
+}
+
+.small {
+  font-size: 12px;
+  color: #f4c5dc;
+}
+
+.reveal {
+  display: none;
+  animation: appear 1s ease;
+}
+
+@keyframes appear {
+  from {opacity:0;transform:translateY(25px);}
+  to {opacity:1;transform:translateY(0);}
+}
+
+.envelope {
+  font-size: 90px;
+  cursor: pointer;
+  filter: drop-shadow(0 0 20px #ff9bc9);
+  animation: envelopeMove 2s infinite;
+}
+
+@keyframes envelopeMove {
+  50% {transform:translateY(-12px);}
+}
+
+.photo {
+  width: 100%;
+  max-width: 230px;
+  height: 260px;
+  object-fit: cover;
+  border: 3px solid #f8c7dd;
+  border-radius: 18px;
+  margin: 10px;
+  box-shadow: 0 0 25px #ffafd355;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 2px solid #f6c3dc;
+  transition: .4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.04);
+}
+
+.gift {
+  font-size: 100px;
+  cursor: pointer;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  50% {transform:translateY(-15px);}
+}
+
+.counter {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px;
+}
+
+.counter div {
+  background: #ffffff15;
+  border: 1px solid #ffffff35;
+  padding: 15px;
+  border-radius: 15px;
+  min-width: 85px;
+}
+
+.counter strong {
+  display: block;
+  font-size: 25px;
+  color: #ffc9df;
+}
+
+.airforce {
+  font-size: 55px;
+  margin: 15px;
+  filter: drop-shadow(0 0 15px #a8d4ff);
+}
+
+.final-heart {
+  font-size: 65px;
+  animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+  50% {transform:scale(1.2);}
+}
+
+footer {
+  padding: 35px;
+  color: #f6c6dc;
+  font-size: 13px;
+}
+
+#musicButton {
+  position: fixed;
+  top: 12px;
+  right: 10px;
+  z-index: 30;
+  font-size: 12px;
+  padding: 11px 16px;
+}
+
+@media(max-width:450px) {
+  .gallery img {
+    height: 165px;
+  }
+
+  .glass {
+    padding: 23px 16px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration:.01ms!important;
+    scroll-behavior:auto!important;
+  }
+}
+/* VOICE AND BALLOON SURPRISE */
+.voice-balloon-section {
+  text-align: center;
+  padding: 45px 15px;
+}
+
+.voice-player {
+  margin: 25px auto;
+  padding: 22px;
+  max-width: 500px;
+  border-radius: 22px;
+  background: #ffffff18;
+  border: 1px solid #ffffff45;
+}
+
+.balloon-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 35px auto;
+  max-width: 650px;
+}
+
+.birthday-balloon {
+  position: relative;
+  width: 75px;
+  height: 95px;
+  border: 0;
+  border-radius: 50% 50% 45% 45%;
+  cursor: pointer;
+  box-shadow: inset -9px -8px 15px #00000020,
+              5px 8px 15px #00000025;
+  transition: transform .2s ease;
+  animation: balloonFloat 2s ease-in-out infinite alternate;
+}
+
+.birthday-balloon:nth-child(1) { background: #ff83b5; }
+.birthday-balloon:nth-child(2) { background: #a99bff; animation-delay: .3s; }
+.birthday-balloon:nth-child(3) { background: #ffcf76; animation-delay: .6s; }
+.birthday-balloon:nth-child(4) { background: #78dce8; animation-delay: .9s; }
+
+.birthday-balloon::before {
+  content: "";
+  position: absolute;
+  bottom: -7px;
+  left: 31px;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-bottom: 0;
+  border-top: 10px solid currentColor;
+}
+
+.birthday-balloon::after {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 45px;
+  background: #ffffffa0;
+  top: 103px;
+  left: 37px;
+}
+
+.birthday-balloon:hover {
+  transform: scale(1.12);
+}
+
+.birthday-balloon.popped {
+  animation: balloonPop .35s ease forwards;
+  pointer-events: none;
+}
+
+@keyframes balloonFloat {
+  from { transform: translateY(0) rotate(-3deg); }
+  to { transform: translateY(-13px) rotate(3deg); }
+}
+
+@keyframes balloonPop {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.5); opacity: .7; }
+  100% { transform: scale(0); opacity: 0; }
+}
+
+.birthday-final-message {
+  display: none;
+  margin: 30px auto;
+  max-width: 600px;
+  padding: 25px 15px;
+  border-radius: 25px;
+  background: #ffffff20;
+  border: 1px solid #ffd1e5;
+  animation: appear 1s ease;
+}
+
+.birthday-final-message h2 {
+  color: #ffd1e5;
+  font-size: clamp(28px, 6vw, 42px);
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="music" loop>
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" onclick="toggleMusic()">
+  ♫ Play our song
+</button>
+
+<!-- FIRST PAGE -->
+
+<section id="home">
+<div class="content">
+
+  <p class="small">✧ A LITTLE UNIVERSE MADE JUST FOR YOU ✧</p>
+
+  <h1 class="glow">Happy Birthday</h1>
+
+  <h2> Baby ❤️</h2>
+
+  <p>
+    To my Sir ji...
+    I have created something special
+    just for you.
+  </p>
+
+  <p>
+    Six years of love, countless memories
+    and a lifetime of dreams.
+  </p>
+
+  <button onclick="startSurprise()">
+    Open your surprise ♡
+  </button>
+
+  <p class="small">01 January 2027</p>
+
+  <p>✦ SIX YEARS, ONE FOREVER ✦</p>
+
+</div>
+</section>
+
+<!-- SIX YEARS -->
+
+<section id="memories">
+<div class="content">
+
+  <h2>Six Years of Us ❤️</h2>
+
+  <p>
+    Six years ago, something beautiful began.
+    And I would still choose you, every single time.
+  </p>
+
+  <div class="counter">
+
+    <div>
+      <strong>06</strong>
+      Years
+    </div>
+
+    <div>
+      <strong>∞</strong>
+      Memories
+    </div>
+
+    <div>
+      <strong>01</strong>
+      Forever
+    </div>
+
+  </div>
+
+  <div class="glass">
+
+    <h2>My little universe</h2>
+
+    <p>
+      For me,Every picture has a story.
+      Every story has a memory.
+      And every memory has YOU.
+    </p>
+
+    <div class="gallery">
+
+      <img src="photo1.jpg" alt="Memory one">
+      <img src="photo2.jpg" alt="Memory two">
+      <img src="photo3.jpg" alt="Memory three">
+      <img src="photo4.jpg" alt="Memory four">
+      <img src="photo5.jpg" alt="Memory five">
+      <img src="photo6.jpg" alt="Memory six">
+
+    </div>
+
+    <p class="small">
+      Six pictures, six years, endless love. ♡
+    </p>
+
+  </div>
+
+</div>
+</section>
+
+<!-- LOVE LETTER -->
+
+<section id="letterSection">
+<div class="content">
+
+  <h2>A Letter For You</h2>
+
+  <p>
+    There are some things that are easier
+    to write than to say...
+  </p>
+
+  <div class="envelope" onclick="show('letter')">
+    💌
+  </div>
+
+  <p class="small">Tap the envelope, my love.</p>
+
+  <div id="letter" class="glass reveal">
+
+    <h2>My Dearest Sir Ji,</h2>
+
+    <p>
+      Happy Birthday, My love. ❤️
+
+      <br><br>
+
+      Six years ago, I never knew that one person
+      could become such a beautiful part of my life.
+
+      <br><br>
+
+      Through every smile, every little fight,
+      every silly conversation and every memory,
+      you have become my favourite person.
+
+      <br><br>
+
+      I know you have dreams, responsibilities
+      and duties that sometimes take you far away.
+      But distance will never change what you
+      mean to me.
+
+      <br><br>
+
+      I am so proud of the person you are.
+      I hope you achieve everything you dream of.
+      I hope you always stay safe, happy and strong.
+
+      <br><br>
+
+      Whenever you look at the sky,
+      remember that somewhere, someone is
+      looking at the same sky and smiling
+      because she has YOU.
+
+      <br><br>
+
+      I love you, Sir ji.
+      Mera bachcha, meri jaan, my favourite human❤️.
+
+      <br><br>
+
+      Yours, forever. ❤️
+    </p>
+
+  </div>
+
+</div>
+</section>
+
+<!-- GIFT -->
+
+<section id="giftSection">
+<div class="content">
+
+  <h2>A Little Gift For You</h2>
+
+  <p>
+    Close your eyes, make a wish
+    and open your surprise!
+  </p>
+
+  <div class="gift" onclick="show('giftMessage')">
+    🎁
+  </div>
+
+  <p class="small">Tap your gift box, bachcha!</p>
+
+  <div id="giftMessage" class="glass reveal">
+
+    <h2>Your Gift Is...</h2>
+
+    <p>
+      A promise.
+
+      <br><br>
+
+      A promise to keep loving you,
+      supporting you, laughing with you
+      and choosing you.
+
+      <br><br>
+
+      I cannot promise that every day
+      will be perfect, but I promise
+      that my heart will always make
+      room for you.
+
+      <br><br>
+
+      You are my favourite gift. ❤️
+    </p>
+
+    <div style="font-size:55px">💝</div>
+
+  </div>
+
+</div>
+</section>
+
+<!-- AIR FORCE SECTION -->
+
+<section id="skySection">
+<div class="content">
+
+  <h2>My Favourite Person Under The Same Sky</h2>
+
+  <div class="airforce">✈️ 🌙 ⭐</div>
+
+  <div class="glass">
+
+    <p>
+      To the man who carries his dreams
+      and responsibilities with pride...
+    </p>
+
+    <p>
+      I know your journey is special.
+      I know there are days when duty comes first,
+      and days when distance makes things difficult.
+    </p>
+
+    <p>
+      But I hope you always remember
+      how proud I am of you.
+    </p>
+
+    <p>
+      May every sky be beautiful,
+      every journey be safe,
+      and every dream find its way home.
+    </p>
+
+    <h2>My Brave Man❤️</h2>
+
+  </div>
+
+</div>
+</section>
+<!-- LOVE GAMES SECTION -->
+
+<section id="loveGames">
+<div class="content">
+
+  <h2>Little Love Games ❤️</h2>
+  <p>Let's see how much you love your girl, Babu! 😂</p>
+
+  <!-- GAME 1 -->
+
+  <div class="game-card">
+
+    <h2>Game 1</h2>
+    <h3 style="font-family:Poppins;color:#ffd1e4;font-size:19px;">
+      Do you love me? 🥺
+    </h3>
+
+    <p>Choose wisely, Sir ji!...choose no</p>
+
+    <div class="game-actions" id="loveGame">
+      <button id="yesButton" onclick="loveAccepted()">
+        YES ❤️
+      </button>
+
+      <button id="noButton" type="button">
+        NO 🙄
+      </button>
+    </div>
+
+    <div class="game-message" id="loveMessage">
+      <h2>HAHA! I KNEW IT! 😘</h2>
+      <p>
+        Mera bachcha I know you love me so much!
+        Jeet to gaye yrr bubbu. ❤️
+      </p>
+    </div>
+
+  </div>
+
+  <!-- GAME 2 -->
+
+  <div class="game-card">
+
+    <h2>Game 2</h2>
+
+    <h3 style="font-family:Poppins;color:#ffd1e4;font-size:19px;">
+      Will you go on a date with me? 🌹
+    </h3>
+
+    <p>
+      Just you and me, a little time together
+      and lots of love. 💗
+    </p>
+
+    <div id="dateChoices" class="game-actions">
+
+      <button onclick="openDateForm()">
+        YES! 💕
+      </button>
+
+      <button onclick="dateDeclined()" style="background:#fff0f5;">
+        NO 🙈
+      </button>
+
+    </div>
+
+    <div id="dateNoMessage" class="game-message">
+      <h3 style="font-family:Poppins;">
+        Awww, okay bachcha! 🥺
+      </h3>
+      <p>
+        No pressure. We can choose another time.
+        Your girl will still be waiting for a date! ❤️
+      </p>
+      <button onclick="openDateForm()">
+        Okay, let's plan it! 💗
+      </button>
+    </div>
+
+    <!-- DATE PLANNER -->
+
+    <div id="dateForm" class="date-form">
+
+      <h2>Our Little Date 💌</h2>
+
+      <p>
+        YAYYYYY! Now let's plan our special date!
+      </p>
+
+      <form id="datePlanner">
+
+        <label>When are you free, Babu? 📅</label>
+        <input type="date" name="date" required>
+
+        <label>What time should we meet? ⏰</label>
+        <input type="time" name="time" required>
+
+        <label>Where should we go? 📍</label>
+        <input
+          type="text"
+          name="venue"
+          placeholder="Choose our date location..."
+          required
+        >
+
+        <label>What should we eat? 🍕</label>
+        <textarea
+          name="menu"
+          placeholder="Pizza, pasta, dessert, your favourite food..."
+          required
+        ></textarea>
+
+        <label>Anything special you want to do? 💗</label>
+        <textarea
+          name="activity"
+          placeholder="Movie, long drive, dinner, walk..."
+        ></textarea>
+
+        <button type="submit">
+          Confirm our date ❤️
+        </button>
+
+      </form>
+
+      <div id="dateResult" class="date-result">
+
+        <h2>IT'S A DATE! 🥳</h2>
+
+        <p>
+          I can't wait to spend time with you,i really want to be with you...
+          my favourite person. ❤️
+        </p>
+
+        <div id="dateSummary"></div>
+
+        <p class="small">
+          Screenshot this and send it to your girl! 💋
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+</section>
+<!-- VOICE AND BALLOON SURPRISE -->
+<section class="voice-balloon-section" id="voiceBalloonSurprise">
+
+  <h2>One Little Surprise, Babu! 💗</h2>
+
+  <p>
+    Before you continue, your girl has something to say...
+  </p>
+
+  <div class="voice-player">
+    <h3>🎙️ A little message from me</h3>
+    <p>ghar pe hu so... ❤️</p>
+
+    <audio id="birthdayVoice" preload="auto">
+      <source src="birthday-voice.mp3" type="audio/mpeg">
+    </audio>
+
+    <button onclick="playBirthdayVoice()">
+      click here ❤️
+    </button>
+  </div>
+
+  <h3>Now pop all four balloons, bachcha! 🎈</h3>
+  <p>Tap each balloon to discover your surprise!</p>
+
+  <div class="balloon-area" id="balloonArea">
+
+    <button class="birthday-balloon"
+      aria-label="Pop balloon 1"
+      onclick="popBirthdayBalloon(this)"></button>
+
+    <button class="birthday-balloon"
+      aria-label="Pop balloon 2"
+      onclick="popBirthdayBalloon(this)"></button>
+
+    <button class="birthday-balloon"
+      aria-label="Pop balloon 3"
+      onclick="popBirthdayBalloon(this)"></button>
+
+    <button class="birthday-balloon"
+      aria-label="Pop balloon 4"
+      onclick="popBirthdayBalloon(this)"></button>
+
+  </div>
+
+  <p id="balloonCounter">Balloons popped: 0 / 4 🎈</p>
+
+  <div id="birthdayFinalMessage"
+       class="birthday-final-message">
+
+    <h2>Happy Birthday Meri Jaan! ❤️ and happy new year darling ❤️❤️ </h2>
+
+    <p>
+      Happiest birthday to my favourite Man,
+      mere Sir ji, mera bachcha! 🥹
+    </p>
+
+    <p>
+      May your life always be filled with happiness,
+      love, success and endless blessings.
+    </p>
+
+    <h2>I LOVE YOU SO MUCH! 💋</h2>
+
+    <p>Forever yours, your girl. ❤️</p>
+
+  </div>
+
+</section>
+<!-- FINAL SURPRISE -->
+
+<section id="finalSection">
+<div class="content">
+
+  <p class="small">ONE LAST QUESTION, BUBBU...</p>
+
+  <h1 class="glow">Will you stay mine forever?</h1>
+
+  <div class="final-heart">❤️</div>
+
+  <div class="glass">
+
+    <h2>Six Years, One Forever</h2>
+
+    <p>
+      If I could go back and live
+      these six years all over again,
+      I would still find my way to you.
+
+      <br><br>
+
+      Different days, different places,
+      different memories...
+
+      <br><br>
+
+      But always YOU.
+    </p>
+
+    <button onclick="finalYes()">
+      last click❤️
+    </button>
+
+    <div id="finalSurprise" class="reveal">
+
+      <h1>FOREVER! ❤️</h1>
+
+      <h2>Happy Birthday Babu!</h2>
+
+      <p>
+        Thank you for six beautiful years.
+        I really wish ki hum abhi sath hote.
+
+        <br><br>
+
+        I LOVE YOU, BABY! 💋
+      </p>
+
+    </div>
+
+  </div>
+
+</div>
+</section>
+
+<footer>
+  Made with endless love, especially for you Bubbu.
+  <br>
+  01.01.2027 ❤️
+</footer>
+
+<script>
+
+// CREATE TWINKLING STARS
+
+const stars = document.getElementById('stars');
+
+for(let i=0;i<100;i++){
+
+  const star = document.createElement('span');
+
+  star.className = 'star';
+  star.innerHTML = '✦';
+
+  star.style.left = Math.random()*100+'%';
+  star.style.top = Math.random()*100+'%';
+
+  star.style.fontSize =
+    (Math.random()*10+5)+'px';
+
+  star.style.animationDelay =
+    Math.random()*3+'s';
+
+  stars.appendChild(star);
+}
+
+// MUSIC
+
+const music = document.getElementById('music');
+
+const musicButton =
+document.getElementById('musicButton');
+
+function startMusic(){
+
+  music.play().then(()=>{
+
+    musicButton.innerHTML =
+    '♫ Pause our song';
+
+  }).catch(()=>{
+
+    musicButton.innerHTML =
+    '♫ Play our song';
+
+  });
+
+}
+
+function toggleMusic(){
+
+  if(music.paused){
+
+    startMusic();
+
+  }else{
+
+    music.pause();
+
+    musicButton.innerHTML =
+    '♫ Play our song';
+
+  }
+
+}
+
+// OPEN SURPRISE AND START MUSIC
+
+function startSurprise(){
+
+  startMusic();
+
+  createCelebration();
+
+  document.getElementById('memories')
+  .scrollIntoView({behavior:'smooth'});
+
+}
+
+// REVEAL HIDDEN CONTENT
+
+function show(id){
+
+  const element =
+  document.getElementById(id);
+
+  element.style.display = 'block';
+
+  element.scrollIntoView({
+    behavior:'smooth',
+    block:'center'
+  });
+
+}
+
+// FLOATING HEARTS
+
+function createHeart(){
+
+  const heart =
+  document.createElement('div');
+
+  heart.className = 'heart';
+
+  const emojis = [
+    '❤️','💕','💗','💖','✨','♡'
+  ];
+
+  heart.innerHTML =
+  emojis[Math.floor(Math.random()*emojis.length)];
+
+  heart.style.left =
+  Math.random()*100+'%';
+
+  heart.style.fontSize =
+  (Math.random()*20+15)+'px';
+
+  document.body.appendChild(heart);
+
+  setTimeout(()=>{
+    heart.remove();
+  },7000);
+
+}
+
+setInterval(createHeart,700);
+
+// CELEBRATION
+
+function createCelebration(){
+
+  for(let i=0;i<35;i++){
+
+    setTimeout(createHeart,i*100);
+
+  }
+
+}
+
+// FINAL BUTTON
+
+function finalYes(){
+
+  show('finalSurprise');
+
+  createCelebration();
+
+}
+// GAME 1: RUNAWAY NO BUTTON
+
+const noButton = document.getElementById('noButton');
+const loveGame = document.getElementById('loveGame');
+
+function moveNoButton() {
+
+  const area = loveGame.getBoundingClientRect();
+  const btn = noButton.getBoundingClientRect();
+
+  const maxX = Math.max(0, area.width - btn.width - 8);
+  const maxY = Math.max(0, area.height - btn.height - 8);
+
+  const newX = Math.random() * maxX;
+  const newY = Math.random() * maxY;
+
+  noButton.style.left = newX + 'px';
+  noButton.style.top = newY + 'px';
+}
+
+noButton.addEventListener('pointerenter', moveNoButton);
+
+noButton.addEventListener('touchstart', function(e) {
+  e.preventDefault();
+  moveNoButton();
+}, {passive:false});
+
+noButton.addEventListener('click', function(e) {
+  e.preventDefault();
+  moveNoButton();
+});
+
+function loveAccepted() {
+
+  document.getElementById('loveMessage').style.display = 'block';
+
+  noButton.style.display = 'none';
+
+  createCelebration();
+
+}
+
+// GAME 2: DATE PLANNER
+
+function openDateForm() {
+
+  document.getElementById('dateNoMessage').style.display = 'none';
+
+  document.getElementById('dateChoices').style.display = 'none';
+
+  document.getElementById('dateForm').style.display = 'block';
+
+  document.getElementById('dateForm').scrollIntoView({
+    behavior:'smooth',
+    block:'center'
+  });
+
+}
+
+function dateDeclined() {
+
+  document.getElementById('dateNoMessage').style.display = 'block';
+
+}
+
+// DATE FORM SUBMISSION
+
+document.getElementById('datePlanner').addEventListener('submit', function(e) {
+
+  e.preventDefault();
+
+  const formData = new FormData(this);
+
+  const date = formData.get('date');
+  const time = formData.get('time');
+  const venue = formData.get('venue');
+  const menu = formData.get('menu');
+  const activity = formData.get('activity');
+
+  const formattedDate = new Date(date + 'T12:00:00')
+    .toLocaleDateString('en-IN', {
+      day:'numeric',
+      month:'long',
+      year:'numeric'
+    });
+
+  document.getElementById('dateSummary').innerHTML = `
+    <p>📅 <strong>${formattedDate}</strong></p>
+    <p>⏰ ${time}</p>
+    <p>📍 ${escapeHTML(venue)}</p>
+    <p>🍕 ${escapeHTML(menu)}</p>
+    <p>💗 ${escapeHTML(activity || 'Just us together!')}</p>
+  `;
+  
+  document.getElementById('dateResult').style.display = 'block';
+
+  document.getElementById('dateResult').scrollIntoView({
+    behavior:'smooth',
+    block:'center'
+  });
+
+  createCelebration();
+
+});
+
+// SAFELY DISPLAY HIS ANSWERS
+
+function escapeHTML(value) {
+
+  return String(value).replace(/[&<>"']/g, function(char) {
+    return {
+      '&':'&amp;',
+      '<':'&lt;',
+      '>':'&gt;',
+      '"':'&quot;',
+      "'":'&#39;'
+    }[char];
+  });
+
+}
+// PLAY MY RECORDED BIRTHDAY VOICE
+function playBirthdayVoice() {
+  const voice = document.getElementById("birthdayVoice");
+
+  voice.play().catch(() => {
+    alert("Please check that birthday-voice.mp3 is in your website folder.");
+  });
+}
+
+// BALLOON POPPING SURPRISE
+let poppedBalloons = 0;
+
+function popBirthdayBalloon(balloon) {
+  if (balloon.classList.contains("popped")) return;
+
+  balloon.classList.add("popped");
+  poppedBalloons++;
+
+  document.getElementById("balloonCounter").textContent =
+    "Balloons popped: " + poppedBalloons + " / 4 🎈";
+
+  // Show birthday message after all four balloons pop
+  if (poppedBalloons === 4) {
+    setTimeout(() => {
+      document.getElementById("birthdayFinalMessage").style.display = "block";
+      document.getElementById("birthdayFinalMessage")
+        .scrollIntoView({ behavior: "smooth", block: "center" });
+
+      if (typeof createCelebration === "function") {
+        createCelebration();
+      }
+    }, 500);
+  }
+}
+</script>
+
+</body>
+</html>
